@@ -1,13 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ahmed Boulahia</h1>
 <h3 align="center">Data Scientist | NLP engineer</h3>
 
-- 🌱 I’m currently learning **how to Build a Modern Python Applications on AWS**
-
-- 💬 Ask me about **anything related to NLP**
+- 💬 Ask me about **anything related to GEN AI and LLMs**
 
 - 📫 How to reach me: **ahmedkhalilboulahia@gmail.com**
 
-- 📝 ML Blog: **https://lncwithahmed.blogspot.com**
+- 📝 ML Blog: **[https://lncwithahmed.blogspot.com](https://medium.com/@ahmed-boulahia)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
